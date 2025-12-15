@@ -95,7 +95,6 @@ pip install langchain langchain-groq pydantic python-dotenv
 ```bash
 python file_name.py
 ```
-# You need to setup .env file along with your groq API key init
 Expected outputs:
 
 * A structured JSON response for a factual question
